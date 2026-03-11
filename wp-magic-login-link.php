@@ -3,7 +3,7 @@
 Plugin Name: WP Magic Login Link
 Description: Allows users to securely log in using a one-click email magic link instead of a password.
 Version: 1.0
-Author: Example Developer
+Author: Brian Shah
 */
 
 if(!defined('ABSPATH')) exit;
